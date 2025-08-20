@@ -1,4 +1,6 @@
-﻿# CHESSAPP  Этап 1 (Структура + зависимости)
+﻿[![CI](https://github.com/<Yliboktebe>/<chessapp>/actions/workflows/ci.yml/badge.svg)](https://github.com/<Yliboktebe>/<chessapp>/actions/workflows/ci.yml)
+
+# CHESSAPP  Этап 1 (Структура + зависимости)
 
 ## Требования
 - Node.js >= 20
@@ -40,3 +42,4 @@ vite.config.ts: server.port = 5173 (без strictPort).
 Версии: node -v, npm -v
 
 Ассеты: DevTools  Network  /cm-chessboard/* (200, без 404/500)
+
